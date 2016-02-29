@@ -11,15 +11,15 @@
 ## მომზადება:
 1. შექმენით GitHub ექაუნთი ნებისმიერი სახელით ან გამოიყენეთ არსებული ექუნთი თუ უკვე გაგაჩნიათ.
 2. შეატყობინეთ ლექტორს იმეილის საშუალებით თექვნი რეალური სახელი და GitHub-ის ნიკი. ლექტორი დაგამატებთ contributors სიაში.
-3. დააყენეთ Eclipse IDE და Java (JRE / JSE)
 4. დააყენეთ [PlantUML](http://plantuml.sourceforge.net/download.html).
 5. PlantUML-ს ესაჭიროება აგრეთვე [graphviz](http://www.graphviz.org/Download..php)
-6. დააყენეთ PlantUML-ის [Eclipse plug-in](http://plantuml.sourceforge.net/eclipse.html)-ი 
-7. გააკეთეთ git clone შემდეგი [HTTPS clone URL](https://github.com/gmamaladze/Design-Patterns.git) -იდან
+3. დააყენეთ Java (JRE / JSE) და Eclipse / IntelliJ IDE (optional)
+6. დააყენეთ PlantUML-ის [Eclipse plug-in](http://plantuml.sourceforge.net/eclipse.html)
+7. გააკეთეთ git clone შემდეგი [HTTPS clone URL](https://github.com/freeuni-sdp/lab-uml-2016.git) -იდან
 
 ## დავალება:
-დავალების მიზანია თოთოეულმა სტუდენტმა ერთი ამორჩეული pattern-ის UML დიაგრამა (ები) შეადგინოს. **ორი სტუდენტის ერთ პატერნზე მუშაობის თავიდან ასაცილებლად** შეიტანეთ თქვენი GitHub-ის ნიკი არჩეული პატერნის Issue-ს Assignee ველში: [დავალებები](https://github.com/gmamaladze/FreeUni-SDP-2013-Lab-UML/issues). მაგალითისათვის იხილეთ [Issue #1: Abstract Factory](https://github.com/gmamaladze/FreeUni-SDP-2013-Lab-UML/issues/1).
- 
+დავალების მიზანია თოთოეულმა სტუდენტმა ერთი ამორჩეული pattern-ის UML დიაგრამა (ები) შეადგინოს. **ორი სტუდენტის ერთ პატერნზე მუშაობის თავიდან ასაცილებლად** შეიტანეთ თქვენი GitHub-ის ნიკი არჩეული პატერნის Issue-ს Assignee ველში: [დავალებები](https://github.com/freeuni-sdp/lab-uml-2016/issues). მაგალითისათვის იხილეთ [Issue #1: Abstract Factory](https://github.com/freeuni-sdp/lab-uml-2016/issues/1).
+
 1. [40%] შეადგინეთ Class დიაგრამა
 2. [40%] შეადგინეთ Sequence დიაგრამა
 3. [20%] შექმენით Wiki გვერდი პატერნის აღწერით. მაგალითისათვის იხილეთ Wiki გვერდი [[Abstract Factory]]
