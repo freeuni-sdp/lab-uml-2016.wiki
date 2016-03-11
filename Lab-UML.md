@@ -16,6 +16,7 @@
 3. დააყენეთ Java (JRE / JSE) და Eclipse / IntelliJ IDE (optional)
 6. დააყენეთ PlantUML-ის [Eclipse plug-in](http://plantuml.sourceforge.net/eclipse.html)
 7. გააკეთეთ git clone შემდეგი [HTTPS clone URL](https://github.com/freeuni-sdp/lab-uml-2016.git) -იდან
+8. დავალების შესრულების შემდეგ ცვლილებები ატვირთეთ origin-ზე
 
 ## დავალება:
 დავალების მიზანია თოთოეულმა სტუდენტმა ერთი ამორჩეული pattern-ის UML დიაგრამა (ები) შეადგინოს. **ორი სტუდენტის ერთ პატერნზე მუშაობის თავიდან ასაცილებლად** შეიტანეთ თქვენი GitHub-ის ნიკი არჩეული პატერნის Issue-ს Assignee ველში: [დავალებები](https://github.com/freeuni-sdp/lab-uml-2016/issues). მაგალითისათვის იხილეთ [Issue #1: Abstract Factory](https://github.com/freeuni-sdp/lab-uml-2016/issues/1).
