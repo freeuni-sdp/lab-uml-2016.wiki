@@ -16,6 +16,7 @@
 7. გააკეთეთ git clone შემდეგი [HTTPS clone URL](https://github.com/freeuni-sdp/lab-uml-2016.git) -იდან
 8. დავალების შესრულების შემდეგ ცვლილებები ატვირთეთ origin-ზე
 9. თქვენზე მონიჭებულ issue-ში დააკომენტარეთ commit hash და დახურეთ
+10. შეავსეთ wiki. სურათები დალინკეთ [ამ](https://help.github.com/articles/adding-images-to-wikis/#linking-to-images-in-a-repository) ინსტრუქციის მიცედვით
 
 ## დავალება:
 დავალების მიზანია თოთოეულმა სტუდენტმა ერთი ამორჩეული pattern-ის UML დიაგრამა (ები) შეადგინოს. **ორი სტუდენტის ერთ პატერნზე მუშაობის თავიდან ასაცილებლად** შეიტანეთ თქვენი GitHub-ის ნიკი არჩეული პატერნის Issue-ს Assignee ველში: [დავალებები](https://github.com/freeuni-sdp/lab-uml-2016/issues). მაგალითისათვის იხილეთ [Issue #1: Abstract Factory](https://github.com/freeuni-sdp/lab-uml-2016/issues/1).
