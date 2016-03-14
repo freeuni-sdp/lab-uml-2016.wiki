@@ -28,5 +28,5 @@
 
 **Object Adapter Sequence Diagram**
 
-![Object Adapter Sequence Diagram](http://imgur.com/46kAbaK)
+![Object Adapter Sequence Diagram](http://i.imgur.com/46kAbaK.png?1)
 
