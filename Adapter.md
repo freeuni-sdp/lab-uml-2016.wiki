@@ -24,7 +24,7 @@
 
 **Object Adapter Class Diagram**
 
-![Object Adapter Class Diagram](http://imgur.com/ySAYZ1b)
+![Object Adapter Class Diagram](http://i.imgur.com/ySAYZ1b.png?1)
 
 **Object Adapter Sequence Diagram**
 
