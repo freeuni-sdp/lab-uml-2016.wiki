@@ -20,7 +20,7 @@
 
 **Class Adapter Sequence Diagram**
 
-![Class Adapter Sequence Diagram](http://i.imgur.com/46kAbaK.png?1)
+![Class Adapter Sequence Diagram](http://i.imgur.com/oLLZj8h.png)
 
 **Object Adapter Class Diagram**
 
@@ -28,5 +28,5 @@
 
 **Object Adapter Sequence Diagram**
 
-![Object Adapter Sequence Diagram](http://i.imgur.com/46kAbaK.png?1)
+![Object Adapter Sequence Diagram](http://i.imgur.com/Q6U5yNf.png)
 
