@@ -16,7 +16,7 @@
 
 **Class Adapter Class Diagram**
 
-![Class Adapter Class Diagram](http://imgur.com/GliWJtY)
+![Class Adapter Class Diagram](http://i.imgur.com/GliWJtY.png?1)
 
 **Class Adapter Sequence Diagram**
 
