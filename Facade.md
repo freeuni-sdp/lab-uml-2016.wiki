@@ -10,11 +10,11 @@
 ###დიაგრამები
 
 ##class diagram
-![Class Diagram](http://s10.postimg.org/f09xr2v8p/image.png)
+![Class Diagram](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Facade/src/facade_new/images/cl.png)
 
 #Sequence Diagrams
 ##move method
-![First Diagram](http://s16.postimg.org/pe0fgk591/seq1.png)
+![First Diagram](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Facade/src/facade_new/images/seq.png)
 
 ##rotate method
-![Second Diagram](http://s29.postimg.org/4ugjn73xz/seq.png)
+![Second Diagram](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Facade/src/facade_new/images/seq1.png)
