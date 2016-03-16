@@ -12,3 +12,5 @@
 გამოყენების ზოგადი წესი შემდეგია: ვქმნით ორიჯინატორის ინსტანსს, ვქმნით Caretaker-ს რომელიც ინახავს ამ ინსტანსს. Caretaker-ის snapshot() მეთოდის გამოძახებით ვინახავთ ორიჯინატორის სასურველ მდგომარებოას. ამის შემდეგ, როგორც არ უნდა შევცვალოთ ორიჯინატორი, მის შენახულ მდგომარეობაზე დაბრუნება შეგვიძლია Caretaker-ის undo() მეთოდის გამოძახებით.
 
 ### დიაგრამები
+![class diagram](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Memento/uml/classD.png)
+![sequence diagram](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Memento/uml/sequenceD.png)
