@@ -1,5 +1,4 @@
-![Sequence Diagram](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Builder/src/images/sequence.png)# Builder
-
+ 
 ## მოკლე აღწერა
 Builder პატერნი გამოიყენება პროდუქტის შექმნის ენკაფსულირებისათვის და ასევე შექმნის პროცესის ნაწილ–ნაწილ დაყოფისათვის.
 
@@ -9,3 +8,6 @@ Builder პატერნი გამოიყენება პროდუ�
 2. ობიექტი იქმნება მრავალი ნაბიჯის გადადგმის შედეგად, რაც საშუალებას გვაძლევს რომ ეს მიღებული ობიექტი მრავალგვარი იყოს. 
 3. კლიენტის მხრიდან დამალულია თუ როგორაა წარმოდგენილი ობიექტი, დამალულია რა ხდება სცენის უკან.
 4. პროდუქტის იმპლემენტაციები შეიძლება შეიცვალოს და კლიენტის მხარეს ცვლილება შეუმჩნეველი დარჩება, რადგანაც კლიენტი მხოლოდ ინტერფეისს ხედავს.
+
+![Class Diagram](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Builder/src/images/class.png)# Builder
+![Sequence Diagram](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Builder/src/images/sequence.png)# Builder
