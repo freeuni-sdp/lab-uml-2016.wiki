@@ -11,8 +11,8 @@
 კონკრეტული სტრატეგიის კლასში გატანა.
 
 ## დიაგრამები
-****Class Diagram
+**Class Diagram**
 ![](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Strategy/uml/ClassDiagram.png)
 
-****Sequence Diagram
+**Sequence Diagram**
 ![](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Strategy/uml/SequenceDiagram.png)
