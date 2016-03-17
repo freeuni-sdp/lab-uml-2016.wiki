@@ -9,3 +9,10 @@
 * როდესაც ერთი კლასი აღწერს რამდენიმე ქცევას და მათი გამოყენების შემთხვევებს პირობითი "სთეითმენთებით" განსაზღვრავს. ასეთ
 დროს პირობითი "სთეითმენთების" მაგივრად შესაძლებელია სტრატეგიის გამოყენება და თითოეული ასეთი "პირობითი ქცევის"
 კონკრეტული სტრატეგიის კლასში გატანა.
+
+## დიაგრამები
+## ****Class Diagram
+![](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Strategy/uml/ClassDiagram.png)
+
+## ****Sequence Diagram
+![](https://github.com/freeuni-sdp/lab-uml-2016/blob/master/Strategy/uml/SequenceDiagram.png)
