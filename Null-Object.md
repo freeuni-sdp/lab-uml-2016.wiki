@@ -8,4 +8,6 @@ Null Object პატერნი გამოიყენება იმის
 
 #დიაგრამები
 
+![](http://s8.postimg.org/khnfb3745/Class_Diagram.png)
+
 ![](http://s24.postimg.org/qu59zda5h/Sequence_Diagram.png)
